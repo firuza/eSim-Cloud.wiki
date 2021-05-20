@@ -1,4 +1,13 @@
-Welcome to the eSim-Cloud wiki! Given below are the list of features (tagged or to be tagged)
+Welcome to the eSim-Cloud wiki! 
+
+# Features required
+* eSim and Arduino
+  * Assignment creation support (teacher-student relationship)
+  * Auto-grading circuits 
+* eSim on Cloud
+* Arduino on Cloud
+
+# Releases
 
 **v1.0: Beta release (Yet to be tagged)**
 * Arduino on Cloud
