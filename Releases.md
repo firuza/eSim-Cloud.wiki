@@ -1,6 +1,6 @@
 Welcome to the eSim-Cloud wiki! Given below are the list of features (tagged or to be tagged)
 
-**v1.0: Beta release**
+**v1.0: Beta release (Yet to be tagged)**
 * Arduino on Cloud
   * Export and Import circuits through json file
   * Some UI improvements
@@ -10,6 +10,16 @@ Welcome to the eSim-Cloud wiki! Given below are the list of features (tagged or 
   * Download graph output
 * General
   * Forgot password and change password
+* In progress
+  * Favourite component (eSim)
+  * Component parameters (eSim)
+  * Dynamic libraries (eSim)
+  * Fix component getting deleted instead of text (Arduino)
+  * Support DHT11 sensor and L293D motor driver IC (Arduino)
+  * LTI
+  * Versioning
+  * Workflow
+  * 
 
 **v0.9: Updated alpha release**
 * Arduino
