@@ -1,5 +1,16 @@
 Welcome to the eSim-Cloud wiki! Given below are the list of features (tagged or to be tagged)
 
+**v1.0: Beta release**
+* Arduino on Cloud
+  * Export and Import circuits through json file
+  * Some UI improvements
+* eSim on Cloud
+  * Fix graph generation
+  * Automatically set the graph unit scale based on the data fetched
+  * Download graph output
+* General
+  * Forgot password and change password
+
 **v0.9: Updated alpha release**
 * Arduino
   * Support for LCD 16x2
