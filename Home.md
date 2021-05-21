@@ -31,6 +31,7 @@ Welcome to the eSim-Cloud wiki!
 # Releases
 
 **v1.0: Beta release (Yet to be tagged)**
+
 The following features are already addressed and merged into develop. As and when some more concrete features are added, the same shall be committed to the develop branch and then shall be merged to the master branch. After which a release will be tagged.
 * Arduino on Cloud
   * Export and Import circuits through json file
