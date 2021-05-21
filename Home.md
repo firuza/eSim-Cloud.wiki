@@ -1,6 +1,15 @@
 Welcome to the eSim-Cloud wiki! 
 
 # Features required
+* In progress
+  * Favourite component (eSim)
+  * Component parameters (eSim)
+  * Dynamic libraries (eSim)
+  * Fix component getting deleted instead of text (Arduino)
+  * Support DHT11 sensor and L293D motor driver IC (Arduino)
+  * LTI
+  * Versioning
+  * Workflow
 * eSim and Arduino
   * Assignment creation support (teacher-student relationship)
   * Auto-grading circuits 
@@ -30,16 +39,6 @@ Welcome to the eSim-Cloud wiki!
   * Download graph output
 * General
   * Forgot password and change password
-* In progress
-  * Favourite component (eSim)
-  * Component parameters (eSim)
-  * Dynamic libraries (eSim)
-  * Fix component getting deleted instead of text (Arduino)
-  * Support DHT11 sensor and L293D motor driver IC (Arduino)
-  * LTI
-  * Versioning
-  * Workflow
-  * 
 
 **v0.9: Updated alpha release**
 * Arduino
