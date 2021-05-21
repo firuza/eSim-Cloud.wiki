@@ -41,7 +41,7 @@ Welcome to the eSim-Cloud wiki!
 * General
   * Forgot password and change password
 
-**v0.9: Updated alpha release**
+**v0.9: Updated alpha release (17 April 2021)**
 * Arduino
   * Support for LCD 16x2
   * Components can be dropped onto the breadboard and simulated
@@ -52,6 +52,6 @@ Welcome to the eSim-Cloud wiki!
 * General
   * Fix breaking dependencies between pymongo and bson
 
-**v0.8: Initial alpha release**
+**v0.8: Initial alpha release (25 June 2020)**
 * The initial alpha release with basic features of simulation (eSim and Arduino)
 
