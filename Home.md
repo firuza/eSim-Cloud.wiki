@@ -19,14 +19,15 @@ Welcome to the eSim-Cloud wiki!
 * Arduino on Cloud
   * 7447 decoder IC
   * ESP8266 wifi module with a logic level convertor from 5v to 3.3v
+  * Ability to change the duty cycle for all PWM pins on the Arduino
+  * Ability to change the value of potentiometer using its knob
+  * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
+  * Assembly support for .ino
+  * Tone function for changing frequency of buzzer (https://github.com/frg-fossee/eSim-Cloud/issues/126)
   * Undo - redo
   * Rotate/Mirror component
   * Resize component
-  * Ability to change the duty cycle for all PWM pins on the Arduino
-  * Ability to change the value of potentiometer using its knob
-  * Tone function for changing frequency of buzzer (https://github.com/frg-fossee/eSim-Cloud/issues/126)
-  * Assembly support for .ino
-  * ERC for breadboard (https://github.com/frg-fossee/eSim-Cloud/issues/184)
+
 
 # Releases
 
