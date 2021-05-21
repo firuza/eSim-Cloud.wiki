@@ -5,6 +5,7 @@ Welcome to the eSim-Cloud wiki!
   * Assignment creation support (teacher-student relationship)
   * Auto-grading circuits 
 * eSim on Cloud
+  * Simulation version history and compare simulation results
 * Arduino on Cloud
   * 7447 decoder IC
   * ESP8266 wifi module with a logic level convertor from 5v to 3.3v
